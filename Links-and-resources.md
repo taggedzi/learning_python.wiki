@@ -1,5 +1,3 @@
-# Links and resources
-
 ## Programs/Binaries:
 Python: [https://www.python.org/](https://www.python.org/)
 
