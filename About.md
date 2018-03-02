@@ -1,0 +1,9 @@
+# About
+
+This is a personal project. In early 2017 I was introduced to python, knowing several other programming languages and needing to learn for business. I jumped right in and started coding. At first knowing what I wanted to do, and how I'd do it in other languages I would try to find the Python equivalents. After taking a few classes on the language now, I've realized that coming into the language with another language mindset puts you at a disadvantage and often times causes programs to be poorly or awkwardly written, because they do not typically use the inherent benefits and though process of the language.
+
+In my learning I have come across a wide variety of information about python. Some of it ANCIENT, some of it cutting edge and at first making sense of all of it was a bit daunting. I did what every good developer does... I started to take notes, keep snippets, horde old files so I could reference a technique, etc. Now I have a HUGE mess of files with notes that don't even necessarily make sense, or don't apply to the version of the language I need to use.
+
+Thus this repo was started.  I wanted to collect and filter through my files and examples so that I could look at them in some sort of rational way.  I have also learned that I learn BEST when I have to teach something or share information about it.  So this project is solving 2 problems at 1 time.  This is not an "educational" site per say, although it certainly could be used to educate, it is more of a repository of examples, concepts, demos and thoughts about the ways to do things in Python.  
+
+The best source of information is obviously the Python Tutorial site or the Python Documentation. But I put this here to help me, and possibly others if they want.
